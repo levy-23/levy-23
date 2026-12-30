@@ -21,7 +21,7 @@ Code available on request.
 ### School team projects
 
 - **Movie recommendation platform** (capstone): a web app that recommends movies from users' ratings and watchlists.
-  *My work:* production Docker Compose setup, a GitHub Actions workflow that builds and publishes images, and CSV/ZIP export of ratings and watchlists.
+  *My work:* React UI components, production Docker Compose setup, a GitHub Actions workflow that builds and publishes images, and CSV/ZIP export of ratings and watchlists.
 - **NBA fantasy basketball decision support:** a web app with player performance predictions and custom fantasy scoring.
   *My work:* React/TypeScript frontend pages for predictions, custom scoring and the home dashboard, including model selection and colour-coded stats.
 - **Procedure lab analytics:** a tool for reviewing why cardiac ablation procedure times vary.
