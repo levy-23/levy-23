@@ -20,12 +20,18 @@ Code available on request.
 
 ### School team projects
 
-- **Movie recommendation platform** (capstone): Docker Compose config and a GitHub Actions workflow that builds and publishes images
-- **NBA fantasy basketball decision support:** player projections and custom scoring (React, TypeScript, FastAPI, Python)
-- **Procedure lab analytics:** turns procedure video and audio into one timestamped event timeline
-- **Electricity price forecasting:** feature selection, lasso and ridge models on about 17,000 hourly records
-- **Warehouse conveyor optimization:** mixed-integer programming model for order scheduling in Gurobi
-- **Student test score prediction:** random forest model on 630,000 rows
+- **Movie recommendation platform** (capstone): a web app that recommends movies from users' ratings and watchlists.
+  *My work:* production Docker Compose setup, a GitHub Actions workflow that builds and publishes images, and CSV/ZIP export of ratings and watchlists.
+- **NBA fantasy basketball decision support:** a web app with player performance predictions and custom fantasy scoring.
+  *My work:* React/TypeScript frontend pages for predictions, custom scoring and the home dashboard, including model selection and colour-coded stats.
+- **Procedure lab analytics:** a tool for reviewing why cardiac ablation procedure times vary.
+  *My work:* a pipeline that turns procedure video and audio into one timestamped event timeline, and timing analysis of 150 cases.
+- **Electricity price forecasting:** machine learning models that predict electricity prices.
+  *My work:* feature selection, and lasso and ridge models on about 17,000 hourly records.
+- **Warehouse conveyor optimization:** scheduling the order in which warehouse orders go through a conveyor.
+  *My work:* formulated and built the mixed-integer programming model in Gurobi, with order data generation and loading.
+- **Student test score prediction:** predicting exam scores from study habits and lifestyle data.
+  *My work:* the random forest model, tuned with grid search and 5-fold cross-validation on 630,000 rows.
 
 ### School individual projects
 
