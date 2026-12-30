@@ -2,8 +2,6 @@ Management Engineering graduate from the University of Waterloo.
 
 **Tools:** Python, SQL, TypeScript, JavaScript, Java, R, VBA, PostgreSQL, Docker, GitHub Actions, Streamlit, Gurobi, scikit-learn
 
-**Experience:** co-op terms at Tenstorrent, UPS, Robert Bosch and York Region
-
 ## Public projects
 
 - [Email automation service](https://github.com/levy-23/email-automated): ingests Gmail notifications, deduplicates them in PostgreSQL and applies user-defined rules (TypeScript, Prisma, Google Pub/Sub)
