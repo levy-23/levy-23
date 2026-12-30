@@ -1,4 +1,4 @@
-Management Engineering graduate from the University of Waterloo, looking for data engineering roles.
+Management Engineering graduate from the University of Waterloo.
 
 **Tools:** Python, SQL, TypeScript, JavaScript, Java, R, VBA, PostgreSQL, Docker, GitHub Actions, Streamlit, Gurobi, scikit-learn
 
@@ -17,15 +17,12 @@ Code available on request.
 
 - **Mango Travel Tips:** installable web app that turns phone notes into travel journals and publishes location tips (Next.js, TypeScript, Supabase, Mapbox)
 - **Backyard:** iOS app for marking the places you've been and sharing them with friends (SwiftUI, Firebase, Google Maps)
-- **Researchers Wall:** mobile knowledge journal for logging facts by topic (Expo, Next.js, Supabase)
-- **Worldfill:** explore a 3D globe and earn medals for the places you look around (Next.js, CesiumJS)
-- **Lands of Earth:** map-based atlas of curated places and stories (Next.js, MapLibre, Supabase)
 - **Bucketlist:** mobile app for saving places and tips (React Native, Expo, Firebase)
 - **Browser games:** a multiplayer ambient zoo and a small minigame hub (JavaScript, WebSockets)
 
 ### School team projects
 
-- **Movie recommendation platform** (capstone): Docker Compose setup and a GitHub Actions workflow that builds and publishes images
+- **Movie recommendation platform** (capstone): Docker Compose config and a GitHub Actions workflow that builds and publishes images
 - **NBA fantasy basketball decision support:** player projections and custom scoring (React, TypeScript, FastAPI, Python)
 - **Procedure lab analytics:** turns procedure video and audio into one timestamped event timeline
 - **Electricity price forecasting:** feature selection, lasso and ridge models on about 17,000 hourly records
